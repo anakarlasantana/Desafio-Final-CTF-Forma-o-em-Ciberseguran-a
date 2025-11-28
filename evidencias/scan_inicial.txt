@@ -1,0 +1,58 @@
+# Nmap 7.94SVN scan initiated Wed Nov 26 14:33:09 2025 as: nmap -sV -sC -O -Pn -oN scan_inicial.txt 98.95.207.28
+Nmap scan report for ec2-98-95-207-28.compute-1.amazonaws.com (98.95.207.28)
+Host is up (0.083s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT     STATE SERVICE VERSION
+21/tcp   open  ftp     vsftpd 3.0.5
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+| -rwxr-xr-x    1 1000     1000         1110 Nov 17 14:28 Dockerfile
+| drwxr-xr-x    2 1000     1000         4096 Nov 17 14:28 confidential
+| drwxr-xr-x    4 0        0            4096 Nov 17 17:55 ftp
+| drwxr-xr-x    2 1000     1000         4096 Nov 17 14:28 public
+| -rwxr-xr-x    1 1000     1000          135 Nov 17 14:28 users.conf
+|_-rwxr-xr-x    1 1000     1000          329 Nov 17 14:28 welcome.txt
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|      Connected to 170.231.58.49
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      At session startup, client count was 5
+|      vsFTPd 3.0.5 - secure, fast, stable
+|_End of status
+80/tcp   open  http    Apache httpd 2.4.54 ((Debian))
+|_http-title: TechCorp Solutions - Solu\xC3\xA7\xC3\xB5es Empresariais
+| http-cookie-flags: 
+|   /: 
+|     PHPSESSID: 
+|_      httponly flag not set
+2222/tcp open  ssh     OpenSSH 8.2p1 Ubuntu 4ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   3072 2c:d4:33:a1:e1:a6:4f:4f:c5:42:f5:98:b2:cc:79:a8 (RSA)
+|_  256 ae:f3:eb:cc:6d:cc:29:31:05:06:e1:c6:9b:dd:19:51 (ED25519)
+3306/tcp open  mysql   MySQL 8.0.44
+| mysql-info: 
+|   Protocol: 10
+|   Version: 8.0.44
+|   Thread ID: 42359
+|   Capabilities flags: 65535
+|   Some Capabilities: SupportsLoadDataLocal, IgnoreSigpipes, InteractiveClient, Speaks41ProtocolOld, LongColumnFlag, ConnectWithDatabase, LongPassword, SupportsTransactions, DontAllowDatabaseTableColumn, SwitchToSSLAfterHandshake, FoundRows, Speaks41ProtocolNew, Support41Auth, IgnoreSpaceBeforeParenthesis, ODBCClient, SupportsCompression, SupportsAuthPlugins, SupportsMultipleResults, SupportsMultipleStatments
+|   Status: Autocommit
+|   Salt: ){\x15nD
+| \x10Vbaz>%0\x06\x0E\x06?4]
+|_  Auth Plugin Name: caching_sha2_password
+8080/tcp open  http    Apache httpd 2.4.65 ((Debian))
+| http-open-proxy: Potentially OPEN proxy.
+|_Methods supported:CONNECTION
+|_http-title: phpMyAdmin
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+OS fingerprint not ideal because: Missing a closed TCP port so results incomplete
+No OS matches for host
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Nov 26 14:35:20 2025 -- 1 IP address (1 host up) scanned in 131.41 seconds

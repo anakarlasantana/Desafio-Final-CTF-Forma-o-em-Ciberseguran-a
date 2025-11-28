@@ -1,0 +1,12 @@
+TODO List - TechCorp IT Department
+===================================
+
+[X] Configurar novo servidor web
+[X] Instalar certificado SSL
+[ ] Trocar senha do banco de dados (ainda é T3chC0rp_S3cr3t_2024!)
+[ ] Configurar firewall
+[ ] Revisar acessos FTP
+[ ] Atualizar documentação
+[ ] Fazer backup dos logs
+
+Reunião na sexta às 14h para discutir migração para cloud.
